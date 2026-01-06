@@ -1,0 +1,33 @@
+{
+  "name": "bitbadges-quickstarter-ai",
+  "version": "1.0.0",
+  "description": "Quickstarter for AI agents to interact with BitBadges blockchain",
+  "type": "module",
+  "scripts": {
+    "setup": "bun run scripts/setup.ts",
+    "update": "bun run scripts/setup.ts --update",
+    "download:proto": "bun run scripts/download-proto.ts",
+    "download:guide": "bun run scripts/download-guide.ts",
+    "download:registry": "bun run scripts/download-registry.ts",
+    "download:full-docs": "bun run scripts/download-full-docs.ts",
+    "create-wallet": "bun run scripts/create-agent-wallet.ts"
+  },
+  "keywords": [
+    "bitbadges",
+    "blockchain",
+    "cosmos",
+    "ai-agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "bitbadgesjs-sdk": "latest",
+    "@cosmjs/proto-signing": "^0.32.0"
+  }
+}
+
