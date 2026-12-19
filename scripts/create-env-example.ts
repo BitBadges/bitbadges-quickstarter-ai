@@ -14,13 +14,13 @@ NETWORK=mainnet
 
 # Chain ID
 # Mainnet: bitbadges-1
-# Testnet: (check chain registry)
+# Testnet: bitbadges-testnet-1
 # Stagenet: (check chain registry)
 CHAIN_ID=bitbadges-1
 
 # API Base URL (optional, defaults based on NETWORK)
 # API_MAINNET_URL=https://api.bitbadges.io
-# API_TESTNET_URL=https://api.bitbadges.io/testnet
+# API_TESTNET_URL=https://api-testnet.bitbadges.io
 # API_STAGENET_URL=https://api.bitbadges.io/stagenet
 
 # LCD Endpoints (optional, defaults based on NETWORK)

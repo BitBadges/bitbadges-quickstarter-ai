@@ -25,14 +25,15 @@ const network = (process.env.NETWORK as Network) || 'mainnet';
 // Chain IDs
 const CHAIN_IDS: Record<Network, string> = {
     mainnet: 'bitbadges-1',
-    testnet: 'bitbadges-testnet', // Update based on actual testnet chain ID
+    testnet: 'bitbadges-testnet-1',
     stagenet: 'bitbadges-stagenet', // Update based on actual stagenet chain ID
 };
 
 // API URLs
 const API_URLS: Record<Network, string> = {
     mainnet: process.env.API_MAINNET_URL || 'https://api.bitbadges.io',
-    testnet: process.env.API_TESTNET_URL || 'https://api.bitbadges.io/testnet',
+    testnet:
+        process.env.API_TESTNET_URL || 'https://api-testnet.bitbadges.io',
     stagenet:
         process.env.API_STAGENET_URL || 'https://api.bitbadges.io/stagenet',
 };
