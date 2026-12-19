@@ -10,7 +10,8 @@
     "download:guide": "bun run scripts/download-guide.ts",
     "download:registry": "bun run scripts/download-registry.ts",
     "download:full-docs": "bun run scripts/download-full-docs.ts",
-    "create-wallet": "bun run scripts/create-agent-wallet.ts"
+    "create-wallet": "bun run scripts/create-agent-wallet.ts",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [
     "bitbadges",

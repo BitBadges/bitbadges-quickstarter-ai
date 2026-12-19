@@ -72,14 +72,14 @@ See `.env.example` for all required environment variables. Key variables include
 The quickstarter supports multiple networks:
 
 -   **Mainnet**: `bitbadges-1`
--   **Testnet**: `bitbadges-2`
+-   **Testnet**: `bitbadges-testnet-1`
 
 ## API Endpoints
 
 ### REST APIs
 
 -   **Mainnet**: https://api.bitbadges.io
--   **Testnet**: https://api.bitbadges.io/testnet
+-   **Testnet**: https://api-testnet.bitbadges.io
 -   **Stagenet**: https://api.bitbadges.io/stagenet
 
 ### On-Chain Endpoints
